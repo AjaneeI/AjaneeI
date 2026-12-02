@@ -79,9 +79,7 @@ From November 2025 through November 2026, I served as **AI Programs & Operations
 
 Psychology shaped how I think about behavior, trust, and decisions. Operations taught me to examine the workflow around the technology. Applied AI brings those perspectives into building, testing, and evaluating systems people can use.
 
-Based in **Greater Boston**. My priority is a Boston-area role in applied AI, implementation, workflow automation or evaluation.
-
-I am also available for **small, scoped paid remote projects**: testing a defined AI workflow, documenting failures and limitations, or building a prototype with a practical handoff. Scope, authorized inputs, deliverables and review are agreed before work begins. See [Boston opportunities and remote project work](https://ajaneeigharo.com/#opportunities).
+Based in **Greater Boston**. I’m joining **Stellix** as an **AI Knowledge Platform Analyst** on **December 7, 2026**. My technical focus is agentic systems, enterprise knowledge architecture, and AI evaluation and reliability.
 
 [AAL](https://ajaneeigharo.com/work/agentic-analytics-lab) shows my controlled analytics evaluation work. [AWRC](https://ajaneeigharo.com/work/ai-workflow-reliability-console) shows how I inspect captured workflow evidence and compare compatible records. Their case studies explain the synthetic examples, prototype status and verification limits.
 
